@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Student Timetable</title>
+
+<link rel="stylesheet" href="timetable.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <h3>APTECH KUBWA</h3>
+            <span>PORTAL V2.0</span>
+        </div>
+
+        <ul class="menu">
+            <li><a href="dashboard-overview.html">Dashboard</a></li>
+            <li><a href="dashboard-courses.html">Courses</a></li>
+            <li><a href="materials.html">Materials</a></li>
+            <li class="active"><a href="timetable.html">Timetable</a></li>
+            <li><a href="payments.html">Payments</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <div class="bottom-links">
+            <a href="#">Settings</a>
+            <a href="#">Help</a>
+            <a href="#">Logout</a>
+        </div>
+
+    </aside>
+
+    <!-- MAIN -->
+
+    <main class="main">
+
+        <div class="topbar">
+
+            <h3>Student Timetable</h3>
+
+            <div class="top-actions">
+                <i class="fa-regular fa-bell"></i>
+
+                <button class="download-btn">
+                    Download Schedule
+                </button>
+            </div>
+
+        </div>
+
+        <!-- WEEK -->
+
+        <div class="week-header">
+
+            <div>MON<br><strong>23</strong></div>
+            <div>TUE<br><strong>24</strong></div>
+            <div>WED<br><strong>25</strong></div>
+            <div>THU<br><strong>26</strong></div>
+            <div>FRI<br><strong>27</strong></div>
+
+        </div>
+
+        <!-- TIMETABLE GRID -->
+
+        <div class="calendar">
+
+            <div class="day">
+
+                <div class="class-card purple">
+                    <small>09:00 - 10:30</small>
+                    <h4>Advanced UX Design</h4>
+                </div>
+
+                <div class="class-card violet">
+                    <small>14:00 - 16:00</small>
+                    <h4>Interaction Theory</h4>
+                </div>
+
+            </div>
+
+            <div class="day">
+
+                <div class="class-card red">
+                    <small>10:00 - 11:00</small>
+                    <h4>Staff Academic Sync</h4>
+                </div>
+
+                <div class="class-card blue">
+                    <small>14:00 - 15:30</small>
+                    <h4>Modern Web Tech</h4>
+                </div>
+
+            </div>
+
+            <div class="day">
+
+                <div class="class-card yellow">
+                    <small>09:00 - 11:00</small>
+                    <h4>Visual Research</h4>
+                </div>
+
+            </div>
+
+            <div class="day">
+
+                <div class="class-card purple">
+                    <small>09:00 - 10:30</small>
+                    <h4>Advanced UX Design</h4>
+                </div>
+
+                <div class="class-card green">
+                    <small>15:00 - 16:30</small>
+                    <h4>Student Mentorship</h4>
+                </div>
+
+            </div>
+
+            <div class="day">
+
+                <div class="class-card violet">
+                    <small>09:00 - 11:00</small>
+                    <h4>Interaction Theory</h4>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- STATS -->
+
+        <div class="stats-grid">
+
+            <div class="stat-card">
+                <h4>Weekly Load</h4>
+                <h2>18.5 Hours</h2>
+
+                <div class="progress">
+                    <div class="fill"></div>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <h4>Upcoming Classes</h4>
+                <p>Next: Visual Research in 2h 15m</p>
+            </div>
+
+            <div class="stat-card">
+                <h4>Active Lab</h4>
+                <p>Lab 402-B is open</p>
+
+                <button>
+                    View Lab Schedule
+                </button>
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+<button class="floating-btn">
+    +
+</button>
+
+
+
+</body>
+</html>

@@ -1,0 +1,936 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wallet Treasury Center</title>
+
+<link rel="stylesheet" href="finacials.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <div class="logo-icon">
+                <i class="fas fa-cube"></i>
+            </div>
+
+            <div>
+                <h3>APTECH KUBWA</h3>
+                <span>ADMIN CONTROL PANEL</span>
+            </div>
+        </div>
+
+        <ul class="menu">
+            <li><i class="fas fa-table-cells"></i> Admin Hub</li>
+
+            <li class="active">
+                <i class="fas fa-wallet"></i>
+                Financials
+            </li>
+
+            <li><i class="fas fa-address-book"></i> Student Directory</li>
+            <li><i class="fas fa-book-open"></i> Course Management</li>
+            <li><i class="fas fa-users"></i> User Management</li>
+            <li><i class="fas fa-file-lines"></i> System Logs</li>
+            <li><i class="fas fa-circle-question"></i> Support</li>
+            <li><i class="fas fa-gear"></i> Settings</li>
+        </ul>
+
+        
+
+        <button class="report-btn">
+            <i class="fas fa-plus-circle"></i>
+            Generate Report
+        </button>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Header -->
+        <div class="top-bar">
+
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" placeholder="Search treasury records...">
+            </div>
+
+            <div class="header-icons">
+                <i class="fas fa-bell"></i>
+                <i class="fas fa-gear"></i>
+
+                <div class="profile">
+                    <div>
+                        <h4>Alex Finance</h4>
+                        <span>Chief Auditor</span>
+                    </div>
+
+                    <img src="https://i.pravatar.cc/45?img=12">
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Wallet Header -->
+        <div class="wallet-header">
+
+            <div>
+                <h1>Wallet Treasury Center</h1>
+                <p>
+                    Manage institutional funds and operational liquidity
+                    across all departments.
+                </p>
+            </div>
+
+            <div class="action-buttons">
+
+                <div class="switch-card">
+                    <span>Freeze All Wallets</span>
+                    <label class="switch">
+                        <input type="checkbox">
+                        <span class="slider"></span>
+                    </label>
+                </div>
+
+                <button class="fund-btn blue">
+                    <i class="fas fa-plus-circle"></i>
+                    Add Funds
+                </button>
+
+                <button class="fund-btn red">
+                    <i class="fas fa-minus-circle"></i>
+                    Deduct Funds
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Balance Cards -->
+        <div class="cards-grid">
+
+            <div class="balance-card">
+
+                <h4>Aggregate Total Balance</h4>
+
+                <h2>₦4,852,940.00</h2>
+
+                <div class="balance-footer">
+
+                    <div class="mini">
+                        <span>MONTHLY GROWTH</span>
+                        <strong class="green">+12.4%</strong>
+                    </div>
+
+                    <div class="mini">
+                        <span>RESERVED</span>
+                        <strong>₦1.2M</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="wallet-card">
+                <div class="wallet-top">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span>Tuition Fund</span>
+                </div>
+
+                <h3>₦2,140,800</h3>
+
+                <div class="line purple"></div>
+            </div>
+
+            <div class="wallet-card">
+                <div class="wallet-top">
+                    <i class="fas fa-tools"></i>
+                    <span>Infrastructure</span>
+                </div>
+
+                <h3>₦1,450,250</h3>
+
+                <div class="line violet"></div>
+            </div>
+
+            <div class="wallet-card">
+                <div class="wallet-top">
+                    <i class="fas fa-flask"></i>
+                    <span>Research</span>
+                </div>
+
+                <h3>₦840,000</h3>
+
+                <div class="line yellow"></div>
+            </div>
+
+            <div class="wallet-card">
+                <div class="wallet-top">
+                    <i class="fas fa-money-check"></i>
+                    <span>Payroll</span>
+                </div>
+
+                <h3>₦421,890</h3>
+
+                <div class="line blue"></div>
+            </div>
+
+        </div>
+
+        <!-- Transaction Table -->
+        <div class="table-card">
+
+            <div class="table-header">
+                <h2>Wallet Transaction Log</h2>
+
+                <div>
+                    <button>Export CSV</button>
+                    <button>Filter</button>
+                </div>
+            </div>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Transaction ID</th>
+                        <th>Category</th>
+                        <th>Date & Time</th>
+                        <th>Initiator</th>
+                        <th>Amount</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>#TRX-98241</td>
+                        <td>Tuition Collection</td>
+                        <td>Oct 24, 2023 • 09:42 AM</td>
+                        <td>Sarah Connor</td>
+                        <td class="green">+₦12,400.00</td>
+                        <td><span class="status success">Completed</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>#TRX-98240</td>
+                        <td>Lab Supplies Purchase</td>
+                        <td>Oct 23, 2023 • 04:15 PM</td>
+                        <td>John Smith</td>
+                        <td class="red">-₦2,150.00</td>
+                        <td><span class="status success">Completed</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>#TRX-98239</td>
+                        <td>Monthly Salaries</td>
+                        <td>Oct 22, 2023 • 01:20 PM</td>
+                        <td>Alex Finance</td>
+                        <td class="red">-₦312,000.00</td>
+                        <td><span class="status pending">Pending</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>#TRX-98238</td>
+                        <td>Grant Disbursement</td>
+                        <td>Oct 21, 2023 • 11:10 AM</td>
+                        <td>Maria Garcia</td>
+                        <td class="green">+₦45,000.00</td>
+                        <td><span class="status success">Completed</span></td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+            <div class="table-footer">
+                <button class="view-btn">
+                    View All Transactions
+                </button>
+            </div>
+
+        </div>
+
+        
+
+
+
+
+<main class="main-content">
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <h1>Payment Management</h1>
+
+        <div class="header-actions">
+            <button class="refund-btn">
+                <i class="fa-solid fa-rotate-left"></i>
+                Refund Control
+            </button>
+
+            <button class="new-payment-btn">
+                <i class="fa-solid fa-plus"></i>
+                New Payment
+            </button>
+        </div>
+    </div>
+
+    <!-- Stats Cards -->
+    <div class="stats-grid">
+
+        <div class="stat-card">
+            <div class="card-top">
+                <i class="fa-regular fa-credit-card"></i>
+                <span class="green">+12%</span>
+            </div>
+
+            <h5>TOTAL REVENUE</h5>
+            <h2>₦142,500.00</h2>
+        </div>
+
+        <div class="stat-card">
+            <div class="card-top">
+                <i class="fa-regular fa-folder"></i>
+                <span class="orange">8 new</span>
+            </div>
+
+            <h5>PENDING APPROVALS</h5>
+            <h2>24 Transactions</h2>
+        </div>
+
+        <div class="stat-card">
+            <div class="card-top">
+                <i class="fa-regular fa-file-lines"></i>
+                <span>Monthly</span>
+            </div>
+
+            <h5>PROCESSED TODAY</h5>
+            <h2>156 Items</h2>
+        </div>
+
+        <div class="stat-card">
+            <div class="card-top">
+                <i class="fa-solid fa-circle-exclamation"></i>
+                <span class="red">-3%</span>
+            </div>
+
+            <h5>FAILED / REJECTED</h5>
+            <h2>₦2,410.50</h2>
+        </div>
+
+    </div>
+
+    <!-- Recent Payment Log -->
+    <div class="payment-log">
+
+        <div class="table-header">
+            <h2>Recent Payment Log</h2>
+
+            <div class="filters">
+                <button>All Status</button>
+                <button>Last 30 Days</button>
+            </div>
+        </div>
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Transaction ID</th>
+                    <th>Student / Entity</th>
+                    <th>Category</th>
+                    <th>Amount</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>#TXN-882190</td>
+                    <td>Sophia Chen</td>
+                    <td>Tuition Fees</td>
+                    <td>₦4,500.00</td>
+                    <td><span class="approved">APPROVED</span></td>
+                    <td><i class="fa-regular fa-eye"></i></td>
+                </tr>
+
+                <tr>
+                    <td>#TXN-882191</td>
+                    <td>Maraus Thorne</td>
+                    <td>Hostel Fees</td>
+                    <td>₦1,200.00</td>
+                    <td><span class="pending">PENDING</span></td>
+                    <td>
+                        <i class="fa-solid fa-check"></i>
+                        <i class="fa-solid fa-xmark"></i>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>#TXN-882192</td>
+                    <td>Elena Rodriguez</td>
+                    <td>Lab Deposit</td>
+                    <td>₦5,900.00</td>
+                    <td><span class="rejected">REJECTED</span></td>
+                    <td><i class="fa-solid fa-rotate-left"></i></td>
+                </tr>
+
+                <tr>
+                    <td>#TXN-882193</td>
+                    <td>Julian Mars</td>
+                    <td>Library Fine</td>
+                    <td>₦7,800.50</td>
+                    <td><span class="approved">APPROVED</span></td>
+                    <td><i class="fa-regular fa-eye"></i></td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <!-- Bottom Cards -->
+    <div class="bottom-grid">
+
+        <!-- Refund -->
+        <div class="refund-card">
+
+            <h2>Refund Control</h2>
+
+            <p>
+                Manage disputed transactions and
+                process student refunds.
+            </p>
+
+            <div class="refund-row">
+                <span>Active Claims</span>
+                <strong>03</strong>
+            </div>
+
+            <div class="refund-row">
+                <span>Avg. Resolution</span>
+                <strong>2.4 Days</strong>
+            </div>
+
+            <button class="dashboard-btn">
+                Open Dashboard →
+            </button>
+
+        </div>
+
+        <!-- Financial Health -->
+        <div class="health-card">
+
+            <h2>Financial Health</h2>
+
+            <div class="metric">
+                <span>Tuition Goal</span>
+                <span>82% Collected</span>
+            </div>
+
+            <div class="progress">
+                <div class="fill fill82"></div>
+            </div>
+
+            <div class="metric">
+                <span>Operational Costs</span>
+                <span>45% Budgeted</span>
+            </div>
+
+            <div class="progress">
+                <div class="fill fill45"></div>
+            </div>
+
+            <div class="circle-box">
+                <div class="circle">
+                    75%
+                </div>
+
+                <p>MONTHLY TARGET REACHED</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</main>
+
+<main class="main-content">
+
+    <!-- Header -->
+    <div class="page-header">
+
+        <div>
+            <h1>Student Directory</h1>
+            <p>
+                Manage and monitor student enrollments and
+                academic status.
+            </p>
+        </div>
+
+        <button class="enroll-btn">
+            <i class="fa-solid fa-plus"></i>
+            Enroll New Student
+        </button>
+
+    </div>
+
+    <!-- Statistics -->
+    <div class="stats-grid">
+
+        <div class="stat-card">
+            <div class="card-top">
+                <i class="fa-solid fa-users"></i>
+                <span class="green">+12%</span>
+            </div>
+
+            <h2>2,845</h2>
+            <p>Total Active Students</p>
+        </div>
+
+        <div class="stat-card">
+            <div class="card-top">
+                <i class="fa-solid fa-user-plus"></i>
+                <span class="green">+5%</span>
+            </div>
+
+            <h2>128</h2>
+            <p>New Enrollments (Month)</p>
+        </div>
+
+        <div class="stat-card">
+            <div class="card-top">
+                <i class="fa-solid fa-face-smile"></i>
+                <span class="red">-2%</span>
+            </div>
+
+            <h2>42</h2>
+            <p>Pending Documents</p>
+        </div>
+
+        <div class="stat-card">
+            <div class="card-top">
+                <i class="fa-regular fa-credit-card"></i>
+            </div>
+
+            <h2>98.2%</h2>
+            <p>Fee Collection Rate</p>
+        </div>
+
+    </div>
+
+    <!-- Student Table -->
+    <div class="student-card">
+
+        <div class="table-header">
+            <h2>Student Database</h2>
+
+            <div class="table-actions">
+                <button><i class="fa-solid fa-filter"></i></button>
+                <button><i class="fa-solid fa-download"></i></button>
+            </div>
+        </div>
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Student Name</th>
+                    <th>Student ID</th>
+                    <th>Course / Department</th>
+                    <th>Enrollment Date</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>Adrian Miller</td>
+                    <td>SA-2023-0842</td>
+                    <td>
+                        <span class="course-tag">
+                            B.Sc. Computer Science
+                        </span>
+                    </td>
+                    <td>Aug 15, 2023</td>
+                    <td>
+                        <span class="status active">● Active</span>
+                    </td>
+                    <td>
+                        <i class="fa-regular fa-eye action-icon"></i>
+                        <i class="fa-solid fa-pen action-icon"></i>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Elena Kostic</td>
+                    <td>SA-2023-1109</td>
+                    <td>
+                        <span class="course-tag">
+                            MBA Innovation
+                        </span>
+                    </td>
+                    <td>Oct 02, 2023</td>
+                    <td>
+                        <span class="status active">● Active</span>
+                    </td>
+                    <td>
+                        <i class="fa-regular fa-eye action-icon"></i>
+                        <i class="fa-solid fa-pen action-icon"></i>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Julian Webb</td>
+                    <td>SA-2024-0012</td>
+                    <td>
+                        <span class="course-tag">
+                            B.A Architecture
+                        </span>
+                    </td>
+                    <td>Jan 12, 2024</td>
+                    <td>
+                        <span class="status inactive">
+                            ● Inactive
+                        </span>
+                    </td>
+                    <td>
+                        <i class="fa-regular fa-eye action-icon"></i>
+                        <i class="fa-solid fa-pen action-icon"></i>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Sarah Lin</td>
+                    <td>SA-2023-0955</td>
+                    <td>
+                        <span class="course-tag">
+                            B.Sc Cyber Security
+                        </span>
+                    </td>
+                    <td>Sep 20, 2023</td>
+                    <td>
+                        <span class="status active">● Active</span>
+                    </td>
+                    <td>
+                        <i class="fa-regular fa-eye action-icon"></i>
+                        <i class="fa-solid fa-pen action-icon"></i>
+                    </td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+        <div class="table-footer">
+            <span>Showing 1–10 of 2,845 students</span>
+
+            <div class="pagination">
+                <button>‹</button>
+                <button class="current">1</button>
+                <button>2</button>
+                <button>3</button>
+                <button>›</button>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Bottom Section -->
+    <div class="bottom-grid">
+
+        <!-- Chart -->
+        <div class="engagement-card">
+
+            <h2>Student Engagement Insights</h2>
+
+            <p>
+                Attendance and grade trends across all
+                departments for the current semester.
+            </p>
+
+            <div class="chart">
+
+                <div class="bar b1"></div>
+                <div class="bar b2"></div>
+                <div class="bar b3"></div>
+                <div class="bar b4"></div>
+                <div class="bar b5"></div>
+
+            </div>
+
+            <div class="labels">
+                <span>CS</span>
+                <span>BIZ</span>
+                <span>ART</span>
+                <span>LAW</span>
+                <span>ENG</span>
+            </div>
+
+        </div>
+
+        <!-- Smart Reports -->
+        <div class="smart-card">
+
+            <div class="smart-icon">
+                ✦
+            </div>
+
+            <h2>Smart Reports</h2>
+
+            <p>
+                Generate automated student
+                performance reports powered by
+                AI analytics.
+            </p>
+
+            <button class="launch-btn">
+                Launch Report Builder
+            </button>
+
+        </div>
+
+    </div>
+
+</main>
+
+<main class="main-content">
+
+    <!-- Header -->
+    <div class="page-header">
+
+        <div>
+            <span class="breadcrumb">
+                FINANCE / INSTALLMENT CENTER
+            </span>
+
+            <h1>Payment Control Center</h1>
+        </div>
+
+        <button class="create-plan-btn">
+            <i class="fa-solid fa-circle-plus"></i>
+            Create Plan
+        </button>
+
+    </div>
+
+    <!-- Top Grid -->
+    <div class="top-grid">
+
+        <!-- Plan Configuration -->
+        <div class="plan-card">
+
+            <div class="card-title">
+                <i class="fa-regular fa-calendar"></i>
+                <h2>Plan Configuration</h2>
+                <span class="draft-badge">DRAFT MODE</span>
+            </div>
+
+            <div class="form-grid">
+
+                <div>
+                    <label>PLAN NAME</label>
+                    <input
+                        type="text"
+                        value="Graduate Semester B - 4 Installments">
+                </div>
+
+                <div>
+                    <label>BASE TUITION FEE</label>
+                    <input type="text" value="₦12500">
+                </div>
+
+            </div>
+
+            <h4>INSTALLMENT DISTRIBUTION</h4>
+
+            <div class="installment">
+
+                <span class="number">1</span>
+
+                <span>Down Payment</span>
+
+                <span>09/01/2024</span>
+
+                <span>25%</span>
+
+                <span>3125</span>
+
+                <i class="fa-regular fa-trash-can"></i>
+
+            </div>
+
+            <div class="installment">
+
+                <span class="number">2</span>
+
+                <span>Second Milestone</span>
+
+                <span>10/15/2024</span>
+
+                <span>25%</span>
+
+                <span>3125</span>
+
+                <i class="fa-regular fa-trash-can"></i>
+
+            </div>
+
+            <button class="add-btn">
+                + ADD MILESTONE
+            </button>
+
+        </div>
+
+        <!-- Right Column -->
+        <div class="side-cards">
+
+            <div class="settings-card">
+
+                <h3>Penalty Settings</h3>
+
+                <label>Late Fee Type</label>
+
+                <div class="fee-box">
+                    <span>₦ 50</span>
+                    <small>/ DAY</small>
+                </div>
+
+                <div class="toggle-row">
+                    <span>
+                        Auto-lock student portal after 7 days
+                    </span>
+
+                    <label class="switch">
+                        <input type="checkbox" checked>
+                        <span class="slider"></span>
+                    </label>
+                </div>
+
+            </div>
+
+            <div class="settings-card">
+
+                <h3>Extension Policies</h3>
+
+                <p>
+                    Define how many days a student can request
+                    an extension before penalties apply.
+                </p>
+
+                <select>
+                    <option>Grace Period: 3 Days</option>
+                </select>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Overdue List -->
+    <div class="overdue-card">
+
+        <div class="card-head">
+            <div>
+                <h2>Critical Overdue List</h2>
+                <p>
+                    Currently 14 students have exceeded
+                    their payment window.
+                </p>
+            </div>
+
+            <button class="notify-btn">
+                Notify All Overdue
+            </button>
+        </div>
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Student</th>
+                    <th>Installment #</th>
+                    <th>Due Date</th>
+                    <th>Days Overdue</th>
+                    <th>Amount + Penalty</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>Julianne Devis</td>
+                    <td>2nd of 4</td>
+                    <td>Oct 15, 2024</td>
+                    <td class="danger">+12 Days</td>
+                    <td>
+                        ₦3,725.00
+                        <small>incl. ₦600 penalty</small>
+                    </td>
+                    <td>📩 🚫</td>
+                </tr>
+
+                <tr>
+                    <td>Marcus Miller</td>
+                    <td>1st of 3</td>
+                    <td>Oct 22, 2024</td>
+                    <td class="danger">+5 Days</td>
+                    <td>
+                        ₦1,250.00
+                        <small>Penalty Pending</small>
+                    </td>
+                    <td>📩 🚫</td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <!-- Stats -->
+    <div class="stats-row">
+
+        <div class="stat-box">
+            <span>ACTIVE PLANS</span>
+            <h2>42</h2>
+        </div>
+
+        <div class="stat-box">
+            <span>EXPECTED REVENUE</span>
+            <h2>₦2.4M</h2>
+        </div>
+
+        <div class="stat-box">
+            <span>COLLECTED</span>
+            <h2 class="purple">84.2%</h2>
+        </div>
+
+        <div class="stat-box">
+            <span>AT RISK</span>
+            <h2 class="red">₦48.5k</h2>
+        </div>
+
+    </div>
+
+</main>
+
+</body>
+</html>

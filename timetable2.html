@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Staff Timetable</title>
+
+<link rel="stylesheet" href="timetable2.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <h3>APTECH KUBWA</h3>
+            <span>STAFF PORTAL V2.0</span>
+        </div>
+
+        <ul class="menu">
+            <li><i class="fa-solid fa-table-columns"></i> Dashboard</li>
+            <li><i class="fa-regular fa-user"></i> Attendance</li>
+            <li><i class="fa-regular fa-folder"></i> Materials</li>
+            <li><i class="fa-solid fa-book-open"></i> Gradebook</li>
+            <li class="active"><i class="fa-regular fa-calendar"></i> Timetable</li>
+        </ul>
+
+        <div class="profile">
+            <img src="https://i.pravatar.cc/60?img=5">
+            <div>
+                <h4>Dr. Sarah Jenkins</h4>
+                <span>Senior Lecturer</span>
+            </div>
+        </div>
+
+    </aside>
+
+    <!-- MAIN -->
+    <main class="main">
+
+        <div class="topbar">
+
+            <h2>Staff Timetable</h2>
+
+            <div class="date-nav">
+                <i class="fa-solid fa-chevron-left"></i>
+                <span>Oct 23 – Oct 27, 2023</span>
+                <i class="fa-solid fa-chevron-right"></i>
+            </div>
+
+            <button class="download-btn">
+                Download Schedule
+            </button>
+
+        </div>
+
+        <!-- TIMETABLE -->
+
+        <div class="timetable">
+
+            <div class="time-column">
+                <span>08:00 AM</span>
+                <span>09:00 AM</span>
+                <span>10:00 AM</span>
+                <span>11:00 AM</span>
+                <span>12:00 PM</span>
+                <span>01:00 PM</span>
+                <span>02:00 PM</span>
+                <span>03:00 PM</span>
+                <span>04:00 PM</span>
+                <span>05:00 PM</span>
+            </div>
+
+            <div class="day">
+                <h4>MON 23</h4>
+
+                <div class="event purple">
+                    <small>09:00 - 10:30</small>
+                    <h5>Advanced UX Design</h5>
+                    <p>Room 402-B</p>
+                </div>
+
+                <div class="event violet">
+                    <small>14:00 - 16:00</small>
+                    <h5>Interaction Theory</h5>
+                    <p>Online Meeting</p>
+                </div>
+
+            </div>
+
+            <div class="day">
+                <h4>TUE 24</h4>
+
+                <div class="event red">
+                    <small>10:00 - 11:00</small>
+                    <h5>Staff Academic Sync</h5>
+                    <p>Boardroom</p>
+                </div>
+
+                <div class="event blue">
+                    <small>14:00 - 15:30</small>
+                    <h5>Modern Web Tech</h5>
+                    <p>Lab 101</p>
+                </div>
+            </div>
+
+            <div class="day">
+                <h4>WED 25</h4>
+
+                <div class="event orange">
+                    <small>09:00 - 11:00</small>
+                    <h5>Visual Research</h5>
+                    <p>Studio C</p>
+                </div>
+            </div>
+
+            <div class="day">
+                <h4>THU 26</h4>
+
+                <div class="event purple">
+                    <small>09:00 - 10:30</small>
+                    <h5>Advanced UX Design</h5>
+                    <p>Room 402-B</p>
+                </div>
+
+                <div class="event green">
+                    <small>15:00 - 16:30</small>
+                    <h5>Student Mentorship</h5>
+                    <p>Office 204</p>
+                </div>
+            </div>
+
+            <div class="day">
+                <h4>FRI 27</h4>
+
+                <div class="event violet">
+                    <small>09:00 - 11:00</small>
+                    <h5>Interaction Theory</h5>
+                    <p>Online Seminar</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- BOTTOM CARDS -->
+
+        <div class="bottom-cards">
+
+            <div class="card">
+                <h3>Weekly Load</h3>
+                <h2>18.5</h2>
+                <p>Hours Total</p>
+
+                <div class="progress">
+                    <div class="fill"></div>
+                </div>
+
+                <span>82% of max capacity reached</span>
+            </div>
+
+            <div class="card">
+                <h3>Upcoming Classes</h3>
+                <p>Next: Visual Research in 2h 15m</p>
+            </div>
+
+            <div class="card">
+                <h3>Active Lab</h3>
+                <p>Lab 402-B is open</p>
+
+                <button>View Lab Schedule</button>
+            </div>
+
+        </div>
+
+        <button class="floating-btn">
+            <i class="fa-solid fa-plus"></i>
+        </button>
+
+    </main>
+
+</div>
+
+<div class="layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+   
+    </aside>
+
+    <!-- Content -->
+    <main class="content">
+
+        <header class="topbar">
+            <h2>Study Materials</h2>
+
+            <div class="actions">
+                <button><i class="fa-regular fa-bell"></i></button>
+
+                <button class="new-module">
+                    <i class="fa-solid fa-circle-plus"></i>
+                    New Module
+                </button>
+            </div>
+        </header>
+
+        <div class="dashboard-grid">
+
+            <!-- Upload Card -->
+            <div class="upload-card">
+
+                <h3>Upload Material</h3>
+
+                <div class="upload-box">
+                    <i class="fa-solid fa-cloud-arrow-up"></i>
+                    <h4>Drag and drop files</h4>
+                    <p>Maximum file size: 50MB</p>
+                </div>
+
+                <label>COURSE NAME</label>
+
+                <select>
+                    <option>Advanced Mathematics II</option>
+                </select>
+
+                <div class="file-types">
+                    <div class="type">PDF</div>
+                    <div class="type">VIDEO</div>
+                    <div class="type">DOC</div>
+                </div>
+
+                <button class="publish-btn">
+                    Publish Material
+                </button>
+
+            </div>
+
+            <!-- Right Section -->
+            <div class="materials-section">
+
+                <h3>Recently Uploaded</h3>
+
+                <div class="material-item">
+                    <div>
+                        <h4>Calculus_Week_4_Derivatives.pdf</h4>
+                        <span>Advanced Math • 2.4 MB • 2 hours ago</span>
+                    </div>
+                </div>
+
+                <div class="material-item">
+                    <div>
+                        <h4>Newtonian_Physics_Lecture.mp4</h4>
+                        <span>Intro to Physics • 42.1 MB</span>
+                    </div>
+                </div>
+
+                <div class="material-item">
+                    <div>
+                        <h4>Assignment_Module_02_Guidelines.docx</h4>
+                        <span>Organic Chemistry • 890 KB</span>
+                    </div>
+                </div>
+
+                <div class="stats-row">
+
+                    <div class="stat-card">
+                        <h2>124</h2>
+                        <p>Total Materials</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <h2>2.8k</h2>
+                        <p>Student Downloads</p>
+                    </div>
+
+                </div>
+
+                <div class="showcase">
+                    <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?w=1200">
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+
+
+</body>
+</html>

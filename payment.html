@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Course Catalog</title>
+
+<link rel="stylesheet" href="payment.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <h3>APTECH KUBWA</h3>
+            <span>PORTAL V2.0</span>
+        </div>
+
+        <ul class="menu">
+            <li><i class="fa-solid fa-table-cells"></i><a href="dashboard.html"> Dashboard</a></li>
+            <li class="active"><i class="fa-solid fa-book"></i> Courses</li>
+            <li><i class="fa-regular fa-folder"></i> Materials</li>
+            <li><i class="fa-regular fa-calendar"></i><a href="timetable.html">Timetable</a></li>
+            <li><i class="fa-regular fa-credit-card"></i><a href="payment2.html">Payments</a></li>
+            <li><i class="fa-regular fa-circle-question"></i><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <div class="bottom-menu">
+            <a href="#">Settings</a>
+            <a href="#">Help</a>
+            <a href="#">Logout</a>
+        </div>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+
+    <main class="main">
+
+        <header class="topbar">
+
+            <div></div>
+
+            <div class="top-right">
+
+                <div class="search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="Search courses...">
+                </div>
+
+                <button class="filter-btn">
+                    Filters
+                </button>
+
+            </div>
+
+        </header>
+
+        <section class="catalog">
+
+            <h1>Course Catalog</h1>
+
+            <p>
+                Elevate your skills with our premium academy paths.
+            </p>
+
+            <div class="tabs">
+                <button class="active">All Courses</button>
+                <button>UI/UX Design</button>
+                <button>Full Stack Dev</button>
+                <button>Data Science</button>
+                <button>Digital Marketing</button>
+            </div>
+
+            <div class="course-grid">
+
+                <div class="course-card">
+
+                    <img src="https://picsum.photos/400/250?1">
+
+                    <h3>Mastering UI/UX Design</h3>
+
+                    <small>12 Weeks • ★ 4.9</small>
+
+                    <p>
+                        Learn user-centered design principles and
+                        high-fidelity prototyping.
+                    </p>
+
+                    <div class="price-row">
+                        <h4>₦599</h4>
+                        <button><a href="ux.html">Enroll</a></button>
+                    </div>
+
+                </div>
+
+                <div class="course-card">
+
+                    <img src="https://picsum.photos/400/250?2">
+
+                    <h3>Full Stack Web Development</h3>
+
+                    <small>24 Weeks • ★ 4.8</small>
+
+                    <p>
+                        React, Node.js and SQL for scalable
+                        applications.
+                    </p>
+
+                    <div class="price-row">
+                        <h4>₦80,000</h4>
+                        <button>Enroll</button>
+                    </div>
+
+                </div>
+
+                <div class="course-card">
+
+                    <img src="https://picsum.photos/400/250?3">
+
+                    <h3>Applied Data Science & AI</h3>
+
+                    <small>16 Weeks • ★ 4.7</small>
+
+                    <p>
+                        Machine learning and predictive analytics.
+                    </p>
+
+                    <div class="price-row">
+                        <h4>₦70,000</h4>
+                        <button>Enroll</button>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- PROMO SECTION -->
+
+            <div class="promo-section">
+
+                <div class="promo-card">
+
+                    <div>
+
+                        <span>NEW PATHWAY</span>
+
+                        <h2>
+                            Mobile App Development
+                            with Flutter
+                        </h2>
+
+                        <p>
+                            Build cross-platform applications
+                            using Flutter.
+                        </p>
+
+                        <div class="promo-buttons">
+                            <button>View Syllabus</button>
+                            <button class="purple">
+                                Join Cohort
+                            </button>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="membership">
+
+                    <i class="fa-solid fa-desktop"></i>
+
+                    <h3>Annual Membership</h3>
+
+                    <p>
+                        Unlock all premium courses.
+                    </p>
+
+                    <button>
+                        Learn More
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+</body>
+</html>
