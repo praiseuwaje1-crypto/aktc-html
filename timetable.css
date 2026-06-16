@@ -232,3 +232,109 @@ display:none;
 }
 
 }
+
+/* Tablet */
+@media (max-width: 1024px){
+
+    .topbar{
+        flex-direction:column;
+        gap:15px;
+        align-items:stretch;
+    }
+
+    .top-actions{
+        justify-content:space-between;
+        width:100%;
+    }
+
+    .calendar{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .stats-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px){
+
+    html,
+    body{
+        overflow-x:hidden;
+    }
+
+    .main{
+        padding:15px;
+    }
+
+    .topbar{
+        padding:15px;
+    }
+
+    .top-actions{
+        flex-direction:column;
+        align-items:stretch;
+        gap:10px;
+    }
+
+    .download-btn{
+        width:100%;
+    }
+
+    .calendar{
+        grid-template-columns:1fr;
+        gap:15px;
+    }
+
+    .day{
+        min-height:auto;
+    }
+
+    .stats-grid{
+        grid-template-columns:1fr;
+    }
+
+    .floating-btn{
+        width:50px;
+        height:50px;
+        font-size:24px;
+        right:15px;
+        bottom:15px;
+    }
+}
+
+/* Small Phones */
+@media (max-width: 480px){
+
+    .main{
+        padding:10px;
+    }
+
+    .topbar{
+        border-radius:15px;
+    }
+
+    .day{
+        padding:12px;
+    }
+
+    .class-card{
+        padding:12px;
+    }
+
+    .stat-card{
+        padding:15px;
+    }
+
+    .download-btn{
+        padding:10px 15px;
+        font-size:14px;
+    }
+
+    .floating-btn{
+        width:45px;
+        height:45px;
+        font-size:20px;
+    }
+}

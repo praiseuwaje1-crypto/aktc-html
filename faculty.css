@@ -5,6 +5,7 @@ box-sizing:border-box;
 font-family:'Segoe UI',sans-serif;
 }
 
+
 body{
 background:#f4f5fb;
 }
@@ -87,10 +88,11 @@ border-radius:15px;
 }
 
 .search input{
-border:none;
-outline:none;
-margin-left:10px;
-width:250px;
+    border:none;
+    outline:none;
+    margin-left:10px;
+    width:100%;
+    min-width:0;
 }
 
 .actions{
@@ -243,4 +245,128 @@ height:100%;
 width:85%;
 background:#5b61ff;
 border-radius:20px;
+}
+
+/* Tablets */
+@media (max-width: 1024px){
+
+    .sidebar{
+        width:200px;
+    }
+
+    .stats{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .content{
+        grid-template-columns:1fr;
+    }
+
+    .cards{
+        grid-template-columns:1fr;
+    }
+
+    .search input{
+        width:180px;
+    }
+}
+
+/* Mobile Phones */
+@media (max-width: 768px){
+
+    .container{
+        flex-direction:column;
+    }
+
+    .sidebar{
+        width:100%;
+        min-height:auto;
+    }
+
+    .main{
+        padding:15px;
+    }
+
+    .header{
+        flex-direction:column;
+        align-items:stretch;
+        gap:15px;
+    }
+
+    .search{
+        width:100%;
+    }
+
+    .search input{
+        width:100%;
+    }
+
+    .actions{
+        justify-content:space-between;
+        width:100%;
+    }
+
+    .title-area h1{
+        font-size:28px;
+    }
+
+    .stats{
+        grid-template-columns:1fr;
+    }
+
+    .content{
+        grid-template-columns:1fr;
+    }
+
+    .cards{
+        grid-template-columns:1fr;
+    }
+
+    .buttons{
+        flex-direction:column;
+    }
+
+    .type{
+        flex-direction:column;
+    }
+
+    .profile{
+        flex-wrap:wrap;
+    }
+}
+
+/* Small Phones */
+@media (max-width: 480px){
+
+    .sidebar{
+        padding:15px;
+    }
+
+    .main{
+        padding:10px;
+    }
+
+    .stat-card,
+    .staff-card,
+    .onboard,
+    .density{
+        padding:15px;
+    }
+
+    .title-area h1{
+        font-size:24px;
+    }
+
+    .search{
+        padding:10px 15px;
+    }
+
+    .profile img,
+    .actions img{
+        width:35px;
+    }
+
+    .staff-card img{
+        width:50px;
+    }
 }
