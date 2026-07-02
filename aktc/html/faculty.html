@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Staff Directory</title>
+    <link rel="stylesheet" href="faculty.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <h3>APTECH KUBWA</h3>
+            <span>STAFF PORTAL V2.0</span>
+        </div>
+
+        <ul class="nav">
+            <li><i class="fa-solid fa-table-columns"></i> Dashboard</li>
+            <li><i class="fa-regular fa-user"></i> Attendance</li>
+            <li><i class="fa-regular fa-folder"></i> Materials</li>
+            <li><i class="fa-solid fa-book-open"></i> Gradebook</li>
+            <li><i class="fa-regular fa-calendar"></i> Timetable</li>
+            <li class="active"><i class="fa-solid fa-graduation-cap"></i> Faculty</li>
+        </ul>
+
+        <div class="profile">
+            <img src="https://i.pravatar.cc/50?img=12">
+            <div>
+                <h4>Dr. Elena Silk</h4>
+                <p>Senior Faculty</p>
+            </div>
+        </div>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main">
+
+        <header class="header">
+
+            <div class="search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text"
+                placeholder="Search staff, ID, or department...">
+            </div>
+
+            <div class="actions">
+                <button class="icon-btn">
+                    <i class="fa-regular fa-bell"></i>
+                </button>
+
+                <button class="icon-btn">
+                    <i class="fa-solid fa-gear"></i>
+                </button>
+
+                <img src="https://i.pravatar.cc/40?img=4">
+            </div>
+
+        </header>
+
+        <section class="title-area">
+            <h1>Staff Directory</h1>
+            <p>Manage and monitor 124 academic and administrative members.</p>
+        </section>
+
+        <!-- STATS -->
+        <section class="stats">
+
+            <div class="stat-card">
+                <h5>TOTAL STAFF</h5>
+                <h2>142</h2>
+                <span>+4 this month</span>
+            </div>
+
+            <div class="stat-card">
+                <h5>ACADEMIC</h5>
+                <h2>86</h2>
+                <p>60% of total workforce</p>
+            </div>
+
+            <div class="stat-card">
+                <h5>ON LEAVE</h5>
+                <h2>12</h2>
+                <p>Returning within 5 days</p>
+            </div>
+
+            <div class="stat-card">
+                <h5>PAYROLL READY</h5>
+                <h2>98%</h2>
+                <p>Processing cycle: Active</p>
+            </div>
+
+        </section>
+
+        <div class="content">
+
+            <!-- STAFF RECORDS -->
+            <div class="records">
+
+                <h2>Recent Records</h2>
+
+                <div class="cards">
+
+                    <div class="staff-card">
+                        <img src="https://i.pravatar.cc/60?img=10">
+
+                        <div class="info">
+                            <h3>Dr. Helena Vance</h3>
+                            <span>COMPUTER SCIENCE</span>
+                        </div>
+
+                        <div class="details">
+                            <p>Designation: Senior Lecturer</p>
+                            <p>Salary Status: Paid</p>
+                        </div>
+
+                        <div class="buttons">
+                            <button>View Dossier</button>
+                            <button>Edit Record</button>
+                        </div>
+                    </div>
+
+                    <div class="staff-card">
+                        <img src="https://i.pravatar.cc/60?img=13">
+
+                        <div class="info">
+                            <h3>Prof. Marcus Thorne</h3>
+                            <span>ECONOMICS</span>
+                        </div>
+
+                        <div class="details">
+                            <p>Designation: Dept. Head</p>
+                            <p>Salary Status: Processing</p>
+                        </div>
+
+                        <div class="buttons">
+                            <button>View Dossier</button>
+                            <button>Edit Record</button>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+            
+
+            <!-- RIGHT PANEL -->
+            <aside class="right-panel">
+
+                <div class="onboard">
+
+                    <h2>Rapid Onboarding</h2>
+
+                    <input type="text"
+                    placeholder="Full Legal Name">
+
+                    <select>
+                        <option>Select Department</option>
+                    </select>
+
+                    <div class="type">
+                        <button class="active-btn">Full-Time</button>
+                        <button>Visiting</button>
+                    </div>
+
+                    <button class="generate">
+                        Generate ID & Create Profile
+                    </button>
+
+                </div>
+
+                <div class="density">
+
+                    <h3>Department Density</h3>
+
+                    <label>CS & TECH</label>
+                    <div class="bar">
+                        <div class="fill"></div>
+                    </div>
+
+                    <label>ENGINEERING</label>
+                    <div class="bar">
+                        <div class="fill"></div>
+                    </div>
+
+                    <label>BUSINESS</label>
+                    <div class="bar">
+                        <div class="fill"></div>
+                    </div>
+
+                </div>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+</div>
+
+</body>
+</html>

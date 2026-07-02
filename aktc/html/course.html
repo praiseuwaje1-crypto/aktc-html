@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Curriculum Explorer</title>
+
+<link rel="stylesheet" href="course.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <div class="logo-icon">
+                <i class="fas fa-cube"></i>
+            </div>
+
+            <div>
+                <h3>APTECH KUBWA</h3>
+                <span>ADMIN CONTROL PANEL</span>
+            </div>
+        </div>
+
+        <ul class="menu">
+            <li><i class="fas fa-th-large"></i> Admin Hub</li>
+            <li><i class="fas fa-chart-bar"></i> Academic Reporting</li>
+            <li><i class="fas fa-wallet"></i> Financials</li>
+
+            <li class="active">
+                <i class="fas fa-book-open"></i>
+                Course Management
+            </li>
+
+            <li><i class="fas fa-user-graduate"></i> Student Directory</li>
+            <li><i class="fas fa-file-lines"></i> System Logs</li>
+            <li><i class="fas fa-circle-question"></i> Support</li>
+            <li><i class="fas fa-gear"></i> Settings</li>
+        </ul>
+
+        <button class="report-btn">
+            <i class="fas fa-plus-circle"></i>
+            Generate Report
+        </button>
+
+    </aside>
+
+    <!-- Main -->
+    <main class="main-content">
+
+        <!-- Top Header -->
+        <div class="top-bar">
+
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text"
+                placeholder="Search courses, modules, or instructors...">
+            </div>
+
+            <div class="header-icons">
+
+                <i class="fas fa-bell"></i>
+                <i class="fas fa-circle-question"></i>
+
+                <div class="profile">
+                    <div>
+                        <h4>Alex Rivera</h4>
+                        <span>SUPERADMIN</span>
+                    </div>
+
+                    <img src="https://i.pravatar.cc/40?img=12">
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Page Header -->
+        <div class="page-header">
+
+            <div>
+                <span class="tag">
+                    ACADEMY • COURSE MANAGEMENT
+                </span>
+
+                <h1>Curriculum Explorer</h1>
+
+                <p>
+                    Design, monitor, and evolve the academic
+                    footprint of Silk Academy.
+                </p>
+            </div>
+
+            <button class="add-course-btn">
+                <i class="fas fa-plus"></i>
+                Add New Course
+            </button>
+
+        </div>
+
+        <!-- Analytics -->
+        <div class="overview-grid">
+
+            <div class="overview-card">
+
+                <div class="card-header">
+                    <div>
+                        <h2>Curriculum Overview</h2>
+                        <p>Department distribution & student density</p>
+                    </div>
+
+                    <div class="tabs">
+                        <span class="active-tab">Active</span>
+                        <span>Planned</span>
+                        <span>Archived</span>
+                    </div>
+                </div>
+
+                <div class="chart">
+
+                    <div class="bar design"></div>
+                    <div class="bar business"></div>
+                    <div class="bar tech"></div>
+                    <div class="bar arts"></div>
+                    <div class="bar law"></div>
+
+                </div>
+
+                <div class="labels">
+                    <span>DESIGN</span>
+                    <span>BUSINESS</span>
+                    <span>TECH</span>
+                    <span>ARTS</span>
+                    <span>LAW</span>
+                </div>
+
+            </div>
+
+            <div class="stats-column">
+
+                <div class="mini-stat">
+                    <h2>12,482</h2>
+                    <p>Total Enrolled Students</p>
+                    <span class="green">+12%</span>
+                </div>
+
+                <div class="mini-stat">
+                    <h2>156</h2>
+                    <p>Active Course Modules</p>
+                    <span>42 Faculty</span>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Filters -->
+        <div class="filters">
+
+            <button class="active-filter">
+                All Departments
+            </button>
+
+            <button>Design</button>
+            <button>Computer Science</button>
+            <button>Marketing</button>
+
+        </div>
+
+        <!-- Courses -->
+        <div class="course-grid">
+
+            <div class="course-card">
+
+                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600"
+                alt="UX">
+
+                <span class="course-tag">DESIGN</span>
+
+                <h3>
+                    Advanced UX Architecture &
+                    Behavioral Design
+                </h3>
+
+                <div class="author">
+                    <img src="https://i.pravatar.cc/35?img=20">
+                    <div>
+                        <strong>Dr. Sarah Jenkins</strong>
+                        <small>Lead Instructor</small>
+                    </div>
+                </div>
+
+                <div class="course-meta">
+                    <span>12 Weeks</span>
+                    <span>1.2k Students</span>
+                </div>
+
+                <div class="course-footer">
+                    <h2>₦599</h2>
+                    <button>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+
+            </div>
+
+            <div class="course-card">
+
+                <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=600"
+                alt="Frontend">
+
+                <span class="course-tag">TECH</span>
+
+                <h3>
+                    Modern Web Systems &
+                    Scalable Architectures
+                </h3>
+
+                <div class="author">
+                    <img src="https://i.pravatar.cc/35?img=18">
+                    <div>
+                        <strong>Marcus Thorne</strong>
+                        <small>Principal Engineer</small>
+                    </div>
+                </div>
+
+                <div class="course-meta">
+                    <span>16 Weeks</span>
+                    <span>840 Students</span>
+                </div>
+
+                <div class="course-footer">
+                    <h2>₦850</h2>
+                    <button>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+
+            </div>
+
+            <div class="course-card">
+
+                <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=600"
+                alt="Business">
+
+                <span class="course-tag">BUSINESS</span>
+
+                <h3>
+                    Global Market Dynamics &
+                    Venture Capital
+                </h3>
+
+                <div class="author">
+                    <img src="https://i.pravatar.cc/35?img=16">
+                    <div>
+                        <strong>Elena Rodriguez</strong>
+                        <small>Strategic Advisor</small>
+                    </div>
+                </div>
+
+                <div class="course-meta">
+                    <span>8 Weeks</span>
+                    <span>2.1k Students</span>
+                </div>
+
+                <div class="course-footer">
+                    <h2>₦420</h2>
+                    <button>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+
+
+<div class="main-content">
+
+    <!-- Header -->
+    <div class="page-header">
+        <h1>Notification Center</h1>
+        <p>
+            Draft and dispatch mass communications
+            across all academy channels.
+        </p>
+    </div>
+
+    <!-- Top Grid -->
+    <div class="notification-grid">
+
+        <!-- Compose -->
+        <div class="compose-card">
+
+            <h2>
+                <i class="fa-solid fa-pen-to-square"></i>
+                Compose Message
+            </h2>
+
+            <div class="form-group">
+                <label>MESSAGE SUBJECT</label>
+                <input type="text"
+                placeholder="Enter message headline...">
+            </div>
+
+            <div class="form-group">
+                <label>CONTENT BODY</label>
+                <textarea
+                placeholder="Type your message here..."></textarea>
+            </div>
+
+            <div class="channels">
+
+                <div class="channel active">
+                    <i class="fa-regular fa-envelope"></i>
+                    <span>EMAIL</span>
+
+                    <label class="switch">
+                        <input type="checkbox" checked>
+                        <span class="slider"></span>
+                    </label>
+                </div>
+
+                <div class="channel">
+                    <i class="fa-regular fa-message"></i>
+                    <span>SMS</span>
+
+                    <label class="switch">
+                        <input type="checkbox">
+                        <span class="slider"></span>
+                    </label>
+                </div>
+
+                <div class="channel active">
+                    <i class="fa-regular fa-bell"></i>
+                    <span>IN-APP</span>
+
+                    <label class="switch">
+                        <input type="checkbox" checked>
+                        <span class="slider"></span>
+                    </label>
+                </div>
+
+            </div>
+
+            <!-- Scheduling -->
+            <div class="schedule-card">
+
+                <h3>
+                    <i class="fa-regular fa-clock"></i>
+                    Scheduling
+                </h3>
+
+                <div class="schedule-options">
+
+                    <button class="schedule-btn active-btn">
+                        ⚡ Send Immediately
+                    </button>
+
+                    <button class="schedule-btn">
+                        <i class="fa-regular fa-calendar"></i>
+                        Schedule Later
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Recipients -->
+        <div class="recipient-card">
+
+            <h2>
+                <i class="fa-solid fa-users"></i>
+                Recipients
+            </h2>
+
+            <div class="tabs">
+                <button class="tab active-tab">
+                    GROUPS
+                </button>
+
+                <button class="tab">
+                    INDIVIDUAL
+                </button>
+            </div>
+
+            <div class="recipient-list">
+
+                <div class="recipient-item active-recipient">
+                    <div>
+                        <h4>All Students</h4>
+                        <p>2,450 members</p>
+                    </div>
+                </div>
+
+                <div class="recipient-item">
+                    <div>
+                        <h4>Faculty Board</h4>
+                        <p>120 members</p>
+                    </div>
+                </div>
+
+                <div class="recipient-item">
+                    <div>
+                        <h4>Parent-Teacher Assoc.</h4>
+                        <p>890 members</p>
+                    </div>
+                </div>
+
+                <div class="recipient-item">
+                    <div>
+                        <h4>Post-Grad Alumni</h4>
+                        <p>4,120 members</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <button class="broadcast-btn">
+                <i class="fa-solid fa-paper-plane"></i>
+                BROADCAST NOW
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- History -->
+    <div class="history-header">
+        <h2>Transmission History</h2>
+
+        <a href="#">
+            View Full Logs →
+        </a>
+    </div>
+
+    <div class="history-grid">
+
+        <div class="history-card delivered">
+
+            <span class="badge green">
+                DELIVERED
+            </span>
+
+            <small>2 hours ago</small>
+
+            <h3>Term 3 Results Published</h3>
+
+            <p>
+                Dear Students, the results for
+                the final term have been uploaded...
+            </p>
+
+        </div>
+
+        <div class="history-card scheduled">
+
+            <span class="badge yellow">
+                SCHEDULED
+            </span>
+
+            <small>Tomorrow, 09:00</small>
+
+            <h3>Campus Maintenance Notice</h3>
+
+            <p>
+                A gentle reminder that the main
+                library will be closed this Saturday...
+            </p>
+
+        </div>
+
+        <div class="history-card draft">
+
+            <span class="badge blue">
+                DRAFT
+            </span>
+
+            <small>Last edited 5m ago</small>
+
+            <h3>Annual Sports Day Invite</h3>
+
+            <p>
+                We are thrilled to announce the
+                upcoming Annual Sports Day...
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+</body>
+</html>

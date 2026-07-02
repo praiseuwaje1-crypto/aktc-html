@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gradebook Dashboard</title>
+    <link rel="stylesheet" href="gradebook.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="logo">
+            <h3>APTECH KUBWA</h3>
+            <p>STAFF PORTAL V2.0</p>
+        </div>
+
+        <ul class="menu">
+            <li><i class="fa-solid fa-table-columns"></i> Dashboard</li>
+            <li><i class="fa-regular fa-user"></i> Attendance</li>
+            <li><i class="fa-regular fa-folder"></i> Materials</li>
+            <li class="active"><i class="fa-solid fa-book-open"></i> Gradebook</li>
+            <li><i class="fa-regular fa-calendar"></i> Timetable</li>
+            <li><i class="fa-solid fa-graduation-cap"></i> Faculty</li>
+        </ul>
+
+        <div class="profile">
+            <img src="https://i.pravatar.cc/60?img=5" alt="">
+            <div>
+                <h4>Dr. Elena Silk</h4>
+                <span>Senior Faculty</span>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Main -->
+    <main class="main">
+
+        <!-- Top Bar -->
+        <div class="topbar">
+            <div>
+                <h2>Gradebook</h2>
+                <p>Advanced Calculus • Section B</p>
+            </div>
+
+            <div class="top-right">
+                <i class="fa-regular fa-bell"></i>
+                <span>Elena S.</span>
+                <img src="https://i.pravatar.cc/40?img=12" alt="">
+            </div>
+        </div>
+
+        <!-- Stats -->
+        <div class="stats">
+
+            <div class="card">
+                <p>Class Average</p>
+                <h2>84.2%</h2>
+                <small class="green">+2.1%</small>
+            </div>
+
+            <div class="card"> 
+                <p>Pending Reviews</p>
+                <h2>12</h2>
+                <small>Assignments</small>
+            </div>
+
+            <div class="card">
+                <p>Top Performer</p>
+                <div class="student">
+                    <div class="avatar">J</div>
+                    <span>Julian Doe</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <p>Next Milestone</p>
+                <h4>Final Exam</h4>
+                <small>In 14 Days</small>
+            </div>
+
+        </div>
+
+        <div class="content">
+
+            <!-- Table -->
+            <div class="submissions">
+
+                <h3>Recent Student Submissions</h3>
+
+                <div class="row">
+                    <img src="https://i.pravatar.cc/50?img=8">
+                    <span>Alex Rivera</span>
+                    <span class="status submitted">Submitted</span>
+                    <strong>92/100</strong>
+                </div>
+
+                <div class="row">
+                    <img src="https://i.pravatar.cc/50?img=9">
+                    <span>Sarah Jenkins</span>
+                    <span class="status grading">Grading</span>
+                    <strong>--/100</strong>
+                </div>
+
+                <div class="row">
+                    <img src="https://i.pravatar.cc/50?img=10">
+                    <span>Liam O'Connell</span>
+                    <span class="status submitted">Submitted</span>
+                    <strong>78/100</strong>
+                </div>
+
+                <div class="row">
+                    <img src="https://i.pravatar.cc/50?img=11">
+                    <span>Maya Patel</span>
+                    <span class="status overdue">Overdue</span>
+                    <strong>0/100</strong>
+                </div>
+
+            </div>
+
+            <!-- Right Side -->
+            <div class="right-panel">
+
+                <div class="grade-card">
+                    <h3>Quick Grade Entry</h3>
+
+                    <input type="text" placeholder="Sarah Jenkins">
+                    <input type="number" placeholder="Enter score">
+
+                    <textarea placeholder="Great work on the derivatives section..."></textarea>
+
+                    <button>Submit Grade</button>
+                </div>
+
+                <div class="insights">
+                    <h4>Assignment Insights</h4>
+
+                    <p>Completion Rate <span>88%</span></p>
+
+                    <div class="progress">
+                        <div class="fill"></div>
+                    </div>
+
+                    <p>Time to Grade (Avg) <strong>4.2 hrs</strong></p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+</body>
+</html>

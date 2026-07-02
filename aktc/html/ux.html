@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Materials Explorer</title>
+
+<link rel="stylesheet" href="ux.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <h3>APTECH KUBWA</h3>
+            <span>PORTAL V2.0</span>
+        </div>
+
+        <ul class="menu">
+            <li><a href="dashboard-overview.html"><i class="fa-solid fa-table-cells"></i> Dashboard</a></li>
+            <li><a href="dashboard-courses.html"><i class="fa-solid fa-book"></i> Courses</a></li>
+            <li class="active"><a href="#"><i class="fa-regular fa-folder"></i> Materials</a></li>
+            <li><a href="#"><i class="fa-regular fa-calendar"></i> Timetable</a></li>
+            <li><a href="#"><i class="fa-regular fa-credit-card"></i> Payments</a></li>
+            <li><a href="#"><i class="fa-regular fa-circle-question"></i> Contact</a></li>
+        </ul>
+
+        <div class="bottom-links">
+            <a href="#">Settings</a>
+            <a href="#">Help</a>
+            <a href="#">Logout</a>
+        </div>
+
+    </aside>
+
+    <!-- Main Content -->
+
+    <main class="main">
+
+        <header class="topbar">
+
+            <h1>Materials Explorer</h1>
+
+            <div class="top-actions">
+
+                <div class="search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="Search resources...">
+                </div>
+
+                <i class="fa-regular fa-bell"></i>
+
+                <img src="https://i.pravatar.cc/40" class="avatar">
+
+            </div>
+
+        </header>
+
+        <div class="course-banner">
+
+            <div class="banner-left">
+
+                <span class="badge">ENROLLED</span>
+
+                <h2>Advance your design career</h2>
+
+                <p>
+                    Access all curriculum assets, design systems,
+                    and case study templates.
+                </p>
+
+                <div class="stats">
+                    <div>
+                        <h3>12</h3>
+                        <span>Modules</span>
+                    </div>
+
+                    <div>
+                        <h3>48</h3>
+                        <span>Resources</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="progress-card">
+
+                <h4>Learning Progress</h4>
+
+                <div class="progress">
+                    <div class="fill"></div>
+                </div>
+
+                <small>75% Complete</small>
+
+                <button>View Billing History</button>
+
+            </div>
+
+        </div>
+
+        <h3 class="section-title">
+            Curriculum Modules
+        </h3>
+
+        <div class="module">
+
+            <div class="module-number">
+                01
+            </div>
+
+            <div class="module-info">
+                <h4>Foundations of Visual Hierarchy</h4>
+                <p>Grid systems, white space and layout.</p>
+            </div>
+
+            <button class="download-btn">
+                Download
+            </button>
+
+        </div>
+
+        <div class="module">
+
+            <div class="module-number">
+                02
+            </div>
+
+            <div class="module-info">
+                <h4>Design Systems & Scalability</h4>
+                <p>Atomic design principles and documentation.</p>
+            </div>
+
+            <button class="download-btn">
+                Download
+            </button>
+
+        </div>
+
+        <div class="module locked">
+
+            <div class="module-number">
+                <i class="fa-solid fa-lock"></i>
+            </div>
+
+            <div class="module-info">
+                <h4>Prototyping & Motion Design</h4>
+                <p>PAYMENT REQUIRED</p>
+            </div>
+
+            <button class="unlock-btn">
+                Pay to Unlock
+            </button>
+
+        </div>
+
+        <div class="module locked">
+
+            <div class="module-number">
+                <i class="fa-solid fa-lock"></i>
+            </div>
+
+            <div class="module-info">
+                <h4>User Testing & Feedback Loops</h4>
+                <p>PAYMENT REQUIRED</p>
+            </div>
+
+            <button class="unlock-btn">
+                Pay to Unlock
+            </button>
+
+        </div>
+
+        <div class="bottom-section">
+
+            <div class="offline-card">
+
+                <h3>Offline Access</h3>
+
+                <p>
+                    Download all materials in a single compressed package.
+                </p>
+
+                <button>
+                    Download All Assets
+                </button>
+
+            </div>
+
+            <div class="policy-card">
+
+                <h3>Course Material Policies</h3>
+
+                <ul>
+                    <li>Educational use only.</li>
+                    <li>Updated every semester.</li>
+                    <li>Contact support for issues.</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>User Management</title>
+
+<link rel="stylesheet" href="usermanagement.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <div class="logo-icon">
+                <i class="fas fa-cube"></i>
+            </div>
+
+            <div>
+                <h3>APTECH KUBWA</h3>
+                <span>ADMIN CONTROL PANEL</span>
+            </div>
+        </div>
+
+        <ul class="menu">
+            <li><i class="fas fa-th-large"></i> Admin Hub</li>
+            <li><i class="fas fa-user-graduate"></i> Student Directory</li>
+            <li><i class="fas fa-wallet"></i> Financials</li>
+            <li><i class="fas fa-book-open"></i> Course Management</li>
+
+            <li class="active">
+                <i class="fas fa-users"></i>
+                User Management
+            </li>
+
+            <li><i class="fas fa-file-lines"></i> System Logs</li>
+            <li><i class="fas fa-circle-question"></i> Support</li>
+            <li><i class="fas fa-gear"></i> Settings</li>
+        </ul>
+
+        <button class="report-btn">
+            <i class="fas fa-plus-circle"></i>
+            Generate Report
+        </button>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Top Bar -->
+        <div class="top-bar">
+
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text"
+                placeholder="Search users or roles...">
+            </div>
+
+            <div class="top-actions">
+
+                <i class="fas fa-bell"></i>
+                <i class="fas fa-gear"></i>
+
+                <div class="profile">
+                    <div>
+                        <h4>Admin User</h4>
+                        <span>Super Admin</span>
+                    </div>
+
+                    <img src="https://i.pravatar.cc/40?img=15">
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Header -->
+        <div class="page-header">
+
+            <div>
+                <span class="page-tag">User Management</span>
+                <h1>Access Control</h1>
+
+                <p>
+                    Manage portal access, roles,
+                    and security permissions.
+                </p>
+            </div>
+
+            <button class="create-btn">
+                <i class="fas fa-user-plus"></i>
+                Create User
+            </button>
+
+        </div>
+
+        <!-- Stats -->
+        <div class="stats-grid">
+
+            <div class="stat-card">
+                <i class="fas fa-users"></i>
+                <h5>TOTAL USERS</h5>
+                <h2>2,481</h2>
+                <span class="green">+12%</span>
+            </div>
+
+            <div class="stat-card">
+                <i class="fas fa-user-shield"></i>
+                <h5>ADMINISTRATORS</h5>
+                <h2>14</h2>
+            </div>
+
+            <div class="stat-card">
+                <i class="fas fa-graduation-cap"></i>
+                <h5>ACTIVE STUDENTS</h5>
+                <h2>1,920</h2>
+            </div>
+
+            <div class="stat-card">
+                <i class="fas fa-user-slash"></i>
+                <h5>SUSPENDED</h5>
+                <h2>32</h2>
+            </div>
+
+        </div>
+
+        <!-- Directory -->
+        <div class="directory-card">
+
+            <div class="card-header">
+                <h2>Directory</h2>
+
+                <div class="table-icons">
+                    <button><i class="fas fa-filter"></i></button>
+                    <button><i class="fas fa-download"></i></button>
+                </div>
+            </div>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>User Details</th>
+                        <th>Role</th>
+                        <th>Status</th>
+                        <th>Last Activity</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Elena Rodriguez</td>
+                        <td><span class="role lecturer">LECTURER</span></td>
+                        <td><span class="status active">● Active</span></td>
+                        <td>2 minutes ago</td>
+                        <td>
+                            <i class="fas fa-pen action"></i>
+                            <i class="fas fa-ban action"></i>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Marcus Thorne</td>
+                        <td><span class="role student">STUDENT</span></td>
+                        <td><span class="status active">● Active</span></td>
+                        <td>5 hours ago</td>
+                        <td>
+                            <i class="fas fa-pen action"></i>
+                            <i class="fas fa-ban action"></i>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Sarah Jenkins</td>
+                        <td><span class="role admin">ADMIN</span></td>
+                        <td>
+                            <span class="status suspended">
+                                ● Suspended
+                            </span>
+                        </td>
+                        <td>2 days ago</td>
+                        <td>
+                            <i class="fas fa-pen action"></i>
+                            <i class="fas fa-rotate-left action"></i>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>David Chen</td>
+                        <td><span class="role lecturer">LECTURER</span></td>
+                        <td><span class="status active">● Active</span></td>
+                        <td>Just now</td>
+                        <td>
+                            <i class="fas fa-pen action"></i>
+                            <i class="fas fa-ban action"></i>
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+            <div class="table-footer">
+                <span>Showing 1-10 of 2,481 users</span>
+
+                <div class="pagination">
+                    <button>Previous</button>
+                    <button class="active-page">Next</button>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Role Definitions -->
+        <div class="roles-card">
+
+            <h2>Role Definitions & Permissions</h2>
+
+            <div class="roles-grid">
+
+                <div class="role-box">
+
+                    <h3>Administrator</h3>
+
+                    <p>
+                        Full system access including financial
+                        records, configuration and security logs.
+                    </p>
+
+                    <ul>
+                        <li>System settings</li>
+                        <li>Financial audits</li>
+                    </ul>
+
+                </div>
+
+                <div class="role-box">
+
+                    <h3>Lecturer</h3>
+
+                    <p>
+                        Academic management privileges including
+                        grading and attendance tracking.
+                    </p>
+
+                    <ul>
+                        <li>Gradebook access</li>
+                        <li>Course creation</li>
+                    </ul>
+
+                </div>
+
+                <div class="role-box">
+
+                    <h3>Student</h3>
+
+                    <p>
+                        Access learning modules, grades,
+                        assignments and profile settings.
+                    </p>
+
+                    <ul>
+                        <li>View grades</li>
+                        <li>Submit assignments</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+</body>
+</html>

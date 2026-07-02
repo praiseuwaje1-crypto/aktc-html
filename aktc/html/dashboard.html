@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aptech Dashboard</title>
+
+<link rel="stylesheet" href="dashboard.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <i class="fa-solid fa-cube"></i>
+            <div>
+                <h3>APTECH KUBWA</h3>
+                <span>STAFF PORTAL V2.0</span>
+            </div>
+        </div>
+
+        <ul class="menu">
+            <li class="active"><i class="fa-solid fa-table-cells-large"></i> Dashboard</li>
+            <li><i class="fa-solid fa-user-check"></i> Attendance</li>
+            <li><i class="fa-regular fa-folder"></i> Materials</li>
+            <li><i class="fa-solid fa-book-open"></i><a href="gradebook.html">Gradebook</a></li>
+            <li><i class="fa-regular fa-calendar"></i><a href="timetable2.html">Timetable</a></li>
+            <li><i class="fa-solid fa-graduation-cap"></i><a href="faculty.html">Faculty</a></li>
+        </ul>
+
+        <div class="profile">
+            <img src="https://i.pravatar.cc/50" alt="">
+            <div>
+                <h4>Dr. Elena Silk</h4>
+                <span>Senior Faculty</span>
+            </div>
+        </div>
+
+    </aside>
+
+    <!-- MAIN -->
+
+    <main class="main">
+
+        <header class="topbar">
+
+            <h1>☀️ Good morning</h1>
+
+            <div class="top-actions">
+
+                <div class="search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="Search student or file...">
+                </div>
+
+                <i class="fa-regular fa-bell"></i>
+
+                <img src="https://i.pravatar.cc/45" alt="" class="avatar">
+
+            </div>
+
+        </header>
+
+        <h2 class="section-title">Assigned Courses</h2>
+
+        <div class="courses">
+
+            <div class="course-card">
+                <span class="tag">ADVANCED</span>
+                <h3>Advanced Typography</h3>
+                <p>Systematic approach to visual hierarchy and digital media.</p>
+            </div>
+
+            <div class="course-card">
+                <span class="tag">FOUNDATIONS</span>
+                <h3>UI Design Fundamentals</h3>
+                <p>Understanding grids, colors and responsive layouts.</p>
+            </div>
+
+        </div>
+
+        <div class="schedule">
+
+            <h2>Today's Class Schedule</h2>
+
+            <div class="schedule-item">
+                <strong>09:00 AM</strong>
+                <span>Advanced Typography</span>
+            </div>
+
+            <div class="schedule-item">
+                <strong>11:30 AM</strong>
+                <span>Curriculum Review Meeting</span>
+            </div>
+
+            <div class="schedule-item">
+                <strong>02:00 PM</strong>
+                <span>UI Design Fundamentals</span>
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- RIGHT PANEL -->
+
+    <aside class="rightbar">
+
+        <div class="widget">
+
+            <h3>ACTION CENTER</h3>
+
+            <div class="actions">
+
+                <button>
+                    <i class="fa-solid fa-plus"></i>
+                    New Material
+                </button>
+
+                <button>
+                    <i class="fa-regular fa-envelope"></i>
+                    Send Notice
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="widget">
+
+            <h3 class="red">ATTENTION NEEDED</h3>
+
+            <div class="alert">
+                Lucas Miller <span>Missing Project</span>
+            </div>
+
+            <div class="alert">
+                Emma Watson <span>Quiz Overdue</span>
+            </div>
+
+            <div class="alert">
+                Liam Garcia <span>Absent 3 days</span>
+            </div>
+
+        </div>
+
+        <div class="widget">
+
+            <h3>UPCOMING DEADLINES</h3>
+
+            <div class="deadline">
+                <strong>14 OCT</strong>
+                <p>Project Phase Submission</p>
+            </div>
+
+            <div class="deadline">
+                <strong>18 OCT</strong>
+                <p>Mid-term Evaluations</p>
+            </div>
+
+        </div>
+
+    </aside>
+
+</div>
+
+<button class="floating-btn"><a href="dashboard-courses.html">
++</a>
+</button>
+
+</body>
+</html>
